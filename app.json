@@ -8,15 +8,27 @@
     "scheme": "portfoliotracker",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "metro": {
+      "resolver": {
+        "alias": {
+          "buffer": "buffer"
+        }
+      }
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.portfoliotracker",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.portfoliotracker"
     },
     "web": {
       "bundler": "metro",
@@ -37,6 +49,12 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "a101358e-d5ef-4de0-9e9a-cbdfbdf23839"
+      }
     }
   }
 }
